@@ -1,0 +1,1 @@
+FlexiCMS is installed in four steps:
