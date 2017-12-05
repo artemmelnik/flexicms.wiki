@@ -1,2 +1,2 @@
 # Overview
-[[Quick start]]
+[[Welcome to FlexiCMS]]
